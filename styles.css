@@ -1,0 +1,93 @@
+/* HERO */
+header {
+  background: no-repeat center/cover url("images/cliff_ocean.jpg");
+  height: 400px;
+}
+
+/* NAVBAR */
+.navbar {
+  background-color: rgba(255, 255, 255, 0.9);
+}
+.navbar-brand img {
+  width: 120px;
+}
+.nav-link {
+  color: #555 !important;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+.nav-item.active .nav-link {
+  background-color: #9ed034;
+  color: #fff !important;
+}
+.nav-link:hover {
+  color: #9ed034 !important;
+}
+
+/* MAIN CONTENT */
+main {
+  padding: 3em 1em;
+}
+main h1 {
+  color: #9ed034;
+  text-align: center;
+  margin-bottom: 1.5em;
+}
+.content-box {
+  border: 1px solid #ddd;
+  background-color: #fff;
+  padding: 1.5em;
+  height: 100%;
+}
+.content-box h5 {
+  font-weight: bold;
+  margin-bottom: 1em;
+}
+
+/* PARTNERS */
+.partners {
+  background-color: #4288c3;
+  padding: 2em 0;
+}
+.partner-logo {
+  background-color: #fff;
+  border-radius: 50%;
+  width: 120px;
+  height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+}
+.partner-logo img {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+}
+
+/* FOOTER */
+footer {
+  background-color: #ecfab8;
+  padding: 2em 0 1em;
+  text-align: center;
+  font-size: 0.9em;
+}
+.social a {
+  font-size: 1.2em;
+  margin: 0 0.5em;
+  color: #333;
+}
+#disclaimer {
+  background-color: #fff;
+  padding: 1em;
+  font-size: 0.85em;
+}
+
+/* RESPONSIVE FIXES */
+@media (max-width: 768px) {
+  footer .copy,
+  footer .social {
+    float: none;
+    text-align: center;
+  }
+}
